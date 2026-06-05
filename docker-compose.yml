@@ -6,6 +6,8 @@ services:
       context: .
       dockerfile: Dockerfile
     container_name: knowledge-mcp
+    environment:
+      - MEMORY_GUARD_MIB=3072
     volumes:
       - vault_data:/vault
       - knowledge_data:/data
