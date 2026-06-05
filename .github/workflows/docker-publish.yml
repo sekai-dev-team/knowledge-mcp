@@ -26,5 +26,5 @@ jobs:
           context: .
           push: true
           tags: |
-            kona01z/knowledge-mcp:latest
-            kona01z/knowledge-mcp:sha-${{ github.sha }}
+            kona01zz/knowledge-mcp:latest
+            kona01zz/knowledge-mcp:sha-${{ github.sha }}
